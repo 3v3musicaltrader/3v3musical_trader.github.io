@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Archivio personale di musical teatrali.">
+  <title>3V3 Musical Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="3V3 Musical Archive home">
+      <span class="brand-mark">3V3</span>
+      <span class="brand-name">MUSICAL <em>ARCHIVE</em></span>
+    </a>
+    <a class="about-link" href="#about">L'archivio</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">IL MIO ARCHIVIO TEATRALE</p>
+        <h1>Ogni musical<br><i>ha una storia.</i></h1>
+        <p class="hero-intro">Un catalogo personale dedicato al mondo del musical theatre: spettacoli, autori, anni e produzioni.</p>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><span>EST.</span><strong>2026</strong><span>THEATRE COLLECTION</span></div>
+    </section>
+
+    <section class="catalogue" aria-label="Catalogo dei musical">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ESPLORA LA COLLEZIONE</p>
+          <h2>Il catalogo</h2>
+        </div>
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-wrap">
+          <span class="sr-only">Cerca per titolo o compositore</span>
+          <span class="search-icon">⌕</span>
+          <input id="search" type="search" placeholder="Cerca titolo, compositore…" autocomplete="off">
+        </label>
+        <label class="select-wrap">
+          <span class="sr-only">Filtra per categoria</span>
+          <select id="category-filter"><option value="">Tutte le categorie</option></select>
+        </label>
+        <label class="select-wrap">
+          <span class="sr-only">Filtra per anno</span>
+          <select id="year-filter"><option value="">Tutti gli anni</option></select>
+        </label>
+        <label class="select-wrap sort-wrap">
+          <span class="sr-only">Ordina catalogo</span>
+          <select id="sort">
+            <option value="title-asc">Titolo A–Z</option>
+            <option value="title-desc">Titolo Z–A</option>
+            <option value="year-asc">Anno crescente</option>
+            <option value="year-desc">Anno decrescente</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="catalogue-grid" class="catalogue-grid"></div>
+      <div id="empty-state" class="empty-state" hidden>
+        <span class="empty-symbol">✳</span>
+        <h3>Nessun musical trovato</h3>
+        <p>Prova a cambiare la ricerca o i filtri.</p>
+        <button id="reset-filters" class="text-button">Azzera i filtri</button>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <p class="eyebrow">DIETRO LE QUINTE</p>
+      <h2>Un archivio in continua evoluzione.</h2>
+      <p>Una raccolta personale per organizzare e riscoprire i musical, dalle grandi produzioni di Broadway ai titoli meno conosciuti.</p>
+    </section>
+  </main>
+
+  <footer><span>3V3 MUSICAL ARCHIVE</span><span>Una collezione personale · 2026</span></footer>
+
+  <dialog id="detail-dialog" class="detail-dialog">
+    <button class="dialog-close" id="dialog-close" aria-label="Chiudi">×</button>
+    <div id="dialog-content"></div>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>

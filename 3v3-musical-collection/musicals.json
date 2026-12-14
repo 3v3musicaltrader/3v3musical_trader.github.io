@@ -1,0 +1,67 @@
+[
+  {
+    "id": "hamilton",
+    "title": "Hamilton",
+    "year": 2015,
+    "category": "Broadway",
+    "composer": "Lin-Manuel Miranda",
+    "lyricist": "Lin-Manuel Miranda",
+    "bookWriter": "Lin-Manuel Miranda",
+    "premiere": "Richard Rodgers Theatre, New York",
+    "description": "Il musical racconta la vita di Alexander Hamilton attraverso una colonna sonora che mescola hip-hop, R&B e teatro musicale.",
+    "poster": "",
+    "posterSearch": "Hamilton original Broadway poster"
+  },
+  {
+    "id": "chicago",
+    "title": "Chicago",
+    "year": 1975,
+    "category": "Broadway",
+    "composer": "John Kander",
+    "lyricist": "Fred Ebb",
+    "bookWriter": "Fred Ebb e Bob Fosse",
+    "premiere": "46th Street Theatre, New York",
+    "description": "Satira del mondo dello spettacolo e della cronaca nera nella Chicago degli anni Venti.",
+    "poster": "",
+    "posterSearch": "Chicago 1975 Broadway musical poster"
+  },
+  {
+    "id": "phantom",
+    "title": "The Phantom of the Opera",
+    "year": 1986,
+    "category": "West End",
+    "composer": "Andrew Lloyd Webber",
+    "lyricist": "Charles Hart",
+    "bookWriter": "Richard Stilgoe e Andrew Lloyd Webber",
+    "premiere": "Her Majesty's Theatre, Londra",
+    "description": "Un misterioso fantasma vive nei sotterranei dell'Opéra di Parigi e si innamora della giovane cantante Christine Daaé.",
+    "poster": "",
+    "posterSearch": "Phantom of the Opera original poster"
+  },
+  {
+    "id": "grease",
+    "title": "Grease",
+    "year": 1971,
+    "category": "Broadway",
+    "composer": "Jim Jacobs e Warren Casey",
+    "lyricist": "Jim Jacobs e Warren Casey",
+    "bookWriter": "Jim Jacobs e Warren Casey",
+    "premiere": "Eden Theatre, New York",
+    "description": "Amori, amicizie e vita da liceali nell'America degli anni Cinquanta.",
+    "poster": "",
+    "posterSearch": "Grease original Broadway musical poster"
+  },
+  {
+    "id": "the-wiz",
+    "title": "The Wiz",
+    "year": 1975,
+    "category": "Broadway",
+    "composer": "Charlie Smalls",
+    "lyricist": "Charlie Smalls",
+    "bookWriter": "William F. Brown",
+    "premiere": "Majestic Theatre, New York",
+    "description": "Una rilettura in chiave soul e R&B del viaggio di Dorothy nel mondo di Oz.",
+    "poster": "",
+    "posterSearch": "The Wiz original Broadway poster"
+  }
+]
